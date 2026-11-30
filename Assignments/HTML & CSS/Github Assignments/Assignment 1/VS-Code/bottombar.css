@@ -1,0 +1,61 @@
+body {
+  font-family: "Google Sans", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+.main {
+  background-color: black;
+  height: 30vh;
+  display: flex;
+  align-items: center;
+}
+.container {
+  color: white;
+  width: 75%;
+  height: 75%;
+  margin-left: 12rem;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+.first {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  flex: 1.2;
+  height: 80%;
+}
+.second {
+  font-size: 0.8rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+  flex: 1;
+  height: 100%;
+}
+.third {
+  font-size: 0.8rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+  flex: 1;
+  height: 100%;
+}
+.forth {
+  font-size: 0.8rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+  flex: 1;
+  height: 100%;
+}
+.logo {
+  display: flex;
+  align-items: center;
+}
+i {
+  font-size: 1.35rem;
+}

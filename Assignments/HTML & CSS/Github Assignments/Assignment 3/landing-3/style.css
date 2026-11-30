@@ -1,0 +1,234 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+html,
+body {
+  margin: 0;
+}
+body {
+  min-height: calc(100vw * 896 / 1195);
+  background: url("./backgroundimage.jfif");
+  background-size: 100vw calc(100vw * 896 / 1195);
+  font-family: sans-serif;
+  position: relative;
+}
+header {
+  width: 90vw;
+  height: 6rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #2b2323;
+  margin: auto;
+}
+.title {
+  font-size: 1.2rem;
+}
+.mid-header {
+  display: flex;
+  justify-content: space-between;
+  width: 25%;
+  font-size: 0.9rem;
+}
+.right-header {
+  display: flex;
+  justify-content: space-between;
+  width: 14%;
+  font-size: 1rem;
+}
+.bar {
+  background-color: #2b2323;
+  width: 0.5px;
+}
+.right-link {
+  text-decoration: underline;
+}
+section {
+  color: #2b2323;
+  position: absolute;
+  left: 4rem;
+  top: 12rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  height: 23rem;
+  scale: 1.025;
+}
+.heading {
+  font-size: 5.5rem;
+  text-align: center;
+}
+.desc {
+  font-size: 1.2rem;
+}
+.btn button {
+  color: white;
+  background-color: #2b2323;
+  border: none;
+  width: 6.75rem;
+  height: 2.5rem;
+  font-size: 0.9rem;
+  border-radius: 27px;
+}
+.bottom-left-card {
+  background-color: #9a7e69;
+  height: 28vh;
+  width: 28vw;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  border: none;
+  border-top-right-radius: 45px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+}
+.top-text {
+  font-size: 1.75rem;
+  width: 10rem;
+  color: white;
+  margin-left: -5rem;
+}
+.bottom-text {
+  font-size: 0.95rem;
+  width: 10rem;
+  color: rgba(255, 255, 255, 0.696);
+  margin-top: -1rem;
+  margin-left: -5rem;
+}
+.bottom-middle-card {
+  width: 7rem;
+  height: 9rem;
+  position: absolute;
+  bottom: 3rem;
+  left: 45vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+}
+.round {
+  width: 3.25rem;
+  height: 3.25rem;
+  border: none;
+  border-radius: 50%;
+  background-color: white;
+  overflow: hidden;
+}
+.imgs {
+  display: flex;
+}
+.bottom-right-card {
+  color: white;
+  width: 25vw;
+  height: 25vh;
+  position: absolute;
+  bottom: 3rem;
+  right: 7.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.small {
+  font-size: 1.5rem;
+  position: absolute;
+  top: 1rem;
+}
+#img1 {
+  height: 5.75rem;
+  width: 5.75rem;
+  margin-left: -1.2rem;
+  margin-top: -0.25rem;
+}
+#img2 {
+  height: 5rem;
+  margin-left: -2.25rem;
+  margin-top: 0.15rem;
+}
+.center-white-div {
+  color: #2b2323;
+  position: relative;
+  width: 42vw;
+  height: 37vh;
+  background-color: white;
+  position: absolute;
+  top: 15.35rem;
+  right: 6.5rem;
+  border: none;
+  border-radius: 45px;
+  display: flex;
+}
+.center-white-left {
+  flex: 1;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.center-white-right {
+  flex: 1;
+  position: relative;
+}
+.bottom-center-text {
+  height: 7rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.top-btns {
+  width: 11rem;
+  display: flex;
+  justify-content: space-evenly;
+}
+.top-btns button {
+  height: 2rem;
+  width: 4rem;
+  background-color: white;
+  border: 1px solid #2b232359;
+  border-radius: 20px;
+}
+.bed-div {
+  height: 11rem;
+  width: 8.5rem;
+  background-color: #d8d3cc;
+  position: absolute;
+  right: 4rem;
+  top: 2.5rem;
+  border: none;
+  border-radius: 18px;
+  overflow: hidden;
+}
+.bed-div img {
+  height: 10rem;
+  position: absolute;
+  top: 1.5rem;
+  left: 2rem;
+}
+.bed-div p {
+  font-size: 0.8rem;
+  margin-top: 1.45rem;
+  margin-left: 1.6rem;
+  font-weight: 600;
+}
+.play-btn {
+  background-color: #937365;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: none;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  top: 6.5rem;
+  left: 2.75rem;
+  z-index: 2;
+}
+.play-btn i {
+  color: white;
+  font-size: 0.8rem;
+}

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quiz App</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <form>
+        <div class="radio-container">
+          <h2>This is the question</h2>
+          <div class="none" style="display: none">
+            <div>
+              <input name="answer" type="radio" id="a" /><label
+                for="a"
+                id="A"
+              ></label>
+            </div>
+            <div>
+              <input name="answer" type="radio" id="b" /><label
+                for="b"
+                id="B"
+              ></label>
+            </div>
+            <div>
+              <input name="answer" id="c" type="radio" /><label
+                for="c"
+                id="C"
+              ></label>
+            </div>
+            <div>
+              <input name="answer" type="radio" id="d" /><label
+                for="d"
+                id="D"
+              ></label>
+            </div>
+          </div>
+        </div>
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+    <script src="./app.js"></script>
+  </body>
+</html>

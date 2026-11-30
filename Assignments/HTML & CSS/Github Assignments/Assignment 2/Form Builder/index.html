@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form Builder</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="builder">
+        <h3>Form Builder</h3>
+        <form>
+          <div class="select">
+            <label>Select Field Type</label>
+
+            <select>
+              <option value="text">Text Input</option>
+              <option value="checkbox">Checkbox</option>
+              <option value="radio">Radio</option>
+            </select>
+          </div>
+          <div class="input">
+            <label for="inpt">Field Label</label>
+            <input
+              required="true"
+              id="inpt"
+              class="inpt"
+              placeholder="Enter field label"
+            />
+          </div>
+          <button>Add Field</button>
+        </form>
+      </div>
+      <div class="preview"><h3>Form Preview</h3></div>
+    </div>
+    <script src="./app.js"></script>
+  </body>
+</html>

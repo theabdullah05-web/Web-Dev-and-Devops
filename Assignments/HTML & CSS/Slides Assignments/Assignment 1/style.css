@@ -1,0 +1,98 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+.container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+.form-container {
+  min-width: 23vw;
+  min-height: 50vh;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: space-between;
+  margin-top: -2.5rem;
+}
+#google {
+  height: 1.9rem;
+  width: 14rem;
+  border: 1.4px solid rgba(0, 0, 0, 0.08);
+  border-radius: 8px;
+  font-size: 0.8rem;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+#google p {
+  margin: auto;
+  font-weight: 500;
+}
+#google i {
+  margin-left: 0.3rem;
+}
+#hr {
+  width: 14rem;
+  height: 0;
+  border: 0.5px solid rgba(0, 0, 0, 0.08);
+  margin: 1rem 0;
+}
+input {
+  height: 1.7rem;
+  width: 14rem;
+  border: 1.4px solid rgba(0, 0, 0, 0.08);
+  border-radius: 8px;
+  margin: 0.45rem 0 0.45rem 0;
+}
+#btn {
+  height: 1.7rem;
+  width: 14.5rem;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  background-color: rgb(164, 164, 164);
+  font-size: 0.65rem;
+}
+label {
+  font-size: 0.9rem;
+}
+#register {
+  font-size: 0.8rem;
+}
+a {
+  text-decoration: underline rgb(164, 164, 164);
+  cursor: pointer;
+}
+.footer {
+  min-width: 100vw;
+  font-size: 0.8rem;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  background-color: rgb(241, 241, 241);
+  min-height: 2.5rem;
+  color: rgb(122, 122, 122);
+}
+.input-container {
+  position: relative;
+  display: inline-flex;
+}
+.input-container input {
+  width: 14.5rem;
+  box-sizing: border-box;
+  padding-right: 40px;
+  height: 1.7rem;
+}
+.input-container button {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}

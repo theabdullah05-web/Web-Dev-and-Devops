@@ -1,0 +1,175 @@
+body {
+  font-family: "Clarity City", sans-serif;
+  margin: 0;
+}
+.blue {
+  color: rgb(0, 0, 78);
+  margin-left: 1.5rem;
+}
+.small {
+  font-weight: 500;
+  font-size: 0.8rem;
+}
+.home {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  flex: 1;
+}
+.search {
+  display: flex;
+  justify-content: end;
+  align-items: center;
+  flex: 1;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  height: 3rem;
+  box-shadow: 0 0.1rem 0.1rem rgb(199, 199, 199);
+  padding: 0 15vw;
+}
+.profile {
+  margin-left: 0.7rem;
+  background-color: rgb(0, 0, 78);
+  color: white;
+  width: 1.8rem;
+  height: 1.8rem;
+  border: none;
+  border-radius: 50%;
+  font-size: 0.8rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+input {
+  width: 11rem;
+  height: 1.5rem;
+  border: 1px solid rgba(210, 210, 210, 0.6);
+  border-radius: 5px;
+  font-size: 0.7rem;
+  font-weight: 500;
+  color: rgb(0, 0, 78);
+}
+#green {
+  background-color: rgb(22, 211, 142);
+  height: 0.8rem;
+  width: 0.8rem;
+  border: none;
+  border-radius: 50%;
+  display: inline-block;
+  margin: 0;
+}
+.hero-section {
+  display: flex;
+  justify-content: space-between;
+  margin: 0 15vw;
+  margin-top: 4rem;
+}
+.box {
+  flex: 1;
+}
+.image {
+  flex: 1;
+  justify-content: end;
+}
+img {
+  height: 20rem;
+}
+#live {
+  border: 1px solid rgba(171, 170, 170, 0.505);
+  border-radius: 11px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-around;
+  font-size: 0.8rem;
+  padding: 0.2rem 0.3rem;
+  width: 14.5rem;
+}
+.box h2 {
+  font-size: 2.7rem;
+  color: rgb(0, 0, 78);
+  margin: 0;
+  margin-top: 1rem;
+}
+.box p {
+  color: rgb(0, 0, 78);
+}
+
+.btns {
+  display: flex;
+  width: 13rem;
+  justify-content: space-between;
+}
+
+#outline {
+  width: 6rem;
+  height: 2.2rem;
+  font-size: 0.8rem;
+  font-weight: 500;
+  border-radius: 5px;
+  border: 1px solid rgb(0, 0, 78);
+  background-color: white;
+  color: rgb(0, 0, 78);
+}
+#active {
+  width: 6rem;
+  height: 2.2rem;
+  font-size: 0.7rem;
+  font-weight: 500;
+  border-radius: 5px;
+  border: none;
+  color: white;
+  background-color: rgb(0, 0, 78);
+}
+.feats {
+  margin: 0 15vw;
+  background-color: rgb(0, 0, 78);
+  height: 7rem;
+  border: none;
+  border-top-left-radius: 6px;
+  border-bottom-left-radius: 6px;
+  border-bottom-right-radius: 6px;
+  border-top-right-radius: 110px;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+.purple {
+  background-color: #babaffb2;
+  display: inline-block;
+}
+.feat {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  margin-left: 1rem;
+}
+
+.card {
+  margin-left: 0.7rem;
+}
+
+.big {
+  font-size: 1.5rem;
+  margin-bottom: 0;
+  color: white;
+}
+.fade {
+  margin-top: -0.2rem;
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 0.75rem;
+}
+.badge {
+  height: 2rem;
+  width: 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-top-right-radius: 8px;
+  border-bottom-left-radius: 8px;
+}
+.white-bar {
+  height: 2.5rem;
+  border: 0.5px solid white;
+}

@@ -1,0 +1,125 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+  overflow: hidden;
+}
+.container {
+  display: flex;
+  min-height: 100vh;
+}
+.mini-containers {
+  flex: 1;
+  padding: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  height: fit-content;
+}
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 2.75rem;
+}
+.top-bar i {
+  margin-right: 0.5rem;
+}
+.top-bar p {
+  font-size: 1.05rem;
+  font-weight: 500;
+}
+.todo {
+  border: 1px solid rgba(58, 53, 53, 0.2);
+  border-radius: 7px;
+  height: 7rem;
+  display: flex;
+  flex-direction: column;
+  margin-top: 1rem;
+  margin-bottom: 0.5rem;
+  padding: 1rem;
+  background-color: rgb(249, 249, 249);
+  cursor: move;
+}
+.top {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.bottom {
+  display: flex;
+  justify-content: space-between;
+  flex: 1;
+}
+.left {
+  flex: 1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.right {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: rgba(58, 53, 53, 0.55);
+}
+.top h4,
+p {
+  margin: 0;
+}
+.top h4 {
+  font-size: 1.1rem;
+}
+.top p {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: rgba(58, 53, 53, 0.55);
+  margin-top: 3px;
+}
+.time {
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: rgba(58, 53, 53, 0.55);
+  justify-content: center;
+  align-items: center;
+}
+.dif {
+  background-color: orange;
+  color: white;
+  border: none;
+  border-radius: 11px;
+  height: 1.5rem;
+  width: 4rem;
+  font-size: 0.7rem;
+  font-weight: 600;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.left i {
+  font-size: 0.95rem;
+}
+.bottom-bar {
+  margin-top: auto;
+  width: 100%;
+}
+button {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 2.35rem;
+  font-size: 1.1rem;
+  color: white;
+  background-color: #333;
+  border: none;
+  border-radius: 8px;
+  padding: 0.8rem;
+  cursor: pointer;
+}
+.dragging {
+  opacity: 0.5;
+}

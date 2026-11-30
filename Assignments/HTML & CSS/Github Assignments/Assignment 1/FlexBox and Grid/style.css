@@ -1,0 +1,22 @@
+body {
+  padding: 0;
+  margin: 0;
+  border: none;
+}
+.container {
+  display: flex;
+  min-height: 100vh;
+  min-width: 100vw;
+  background-color: grey;
+  border: none;
+  justify-content: center;
+  align-items: center;
+}
+.box {
+  background-color: green;
+  width: 1200px;
+  height: 500px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

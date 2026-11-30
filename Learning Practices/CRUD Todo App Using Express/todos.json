@@ -1,0 +1,5 @@
+[
+  { "name": "abdullah", "todos": ["eat", "code", "workout"] },
+  { "name": "Victor", "todos": ["Doom", "Create Battle World"] },
+  { "name": "Reed", "todos": ["Save Multiverse"] }
+]

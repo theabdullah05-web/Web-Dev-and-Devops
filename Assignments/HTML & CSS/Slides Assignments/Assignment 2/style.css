@@ -1,0 +1,94 @@
+body {
+  display: flex;
+  margin: 0;
+  padding: 0;
+  font-family: "Google Sans", sans-serif;
+}
+.black {
+  background-color: rgb(27, 27, 27);
+  flex: 1;
+  min-height: 100vh;
+  color: white;
+}
+.white {
+  background-color: white;
+  flex: 1;
+  min-height: 100vh;
+}
+.white-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.box {
+  height: 45vh;
+  width: 35vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+}
+.semi-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-height: 1.5rem;
+}
+form {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.divs-container {
+  display: flex;
+}
+label {
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: rgba(0, 0, 0, 0.7);
+}
+input {
+  margin-top: 0.3rem;
+  width: 99%;
+  height: 1.5rem;
+  border: 1.3px solid rgba(0, 0, 0, 0.2);
+  border-radius: 6px;
+}
+button {
+  background-color: black;
+  color: white;
+  border: none;
+  border-radius: 13px;
+  height: 1.7rem;
+  width: 3.1rem;
+  font-size: 0.7rem;
+}
+.slide {
+  width: 3.1rem;
+  height: 0;
+  border: 1.4px solid rgba(0, 0, 0, 0.2);
+  margin-left: 5px;
+  border-radius: 1px;
+}
+#d1 {
+  width: 3.1rem;
+  height: 0;
+  border: 1.4px solid rgba(0, 0, 0, 0.7);
+  margin-left: 5px;
+  border-radius: 12px;
+}
+.black-container {
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  padding-left: 2.5rem;
+}
+.points-div {
+  margin-top: -3rem;
+}
+.points {
+  color: rgba(255, 255, 255, 0.88);
+  font-size: 0.8rem;
+}
